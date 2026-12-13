@@ -1100,3 +1100,52 @@ footer .script {
     display: none;
   }
 }
+
+.attire {
+  padding-block: clamp(3.5rem, 8vw, 5rem) 1.75rem;
+  max-width: 650px;
+  border-top: 1px solid var(--line);
+}
+.attire-hanger {
+  display: block;
+  width: 90px;
+  height: 56px;
+  color: var(--sage);
+  margin: 0 auto 0.875rem;
+}
+.attire h2 {
+  color: var(--pine);
+  line-height: 1.08;
+  margin: 0 0 1rem;
+}
+.attire p {
+  max-width: 29rem;
+  margin: 0 auto;
+  font-weight: 400;
+}
+.attire-swatches {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(0.75rem, 4vw, 1.375rem);
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem auto 0;
+}
+.attire-swatches li {
+  width: clamp(2.35rem, 8vw, 2.875rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--swatch);
+  box-shadow: inset 0 0 0 1px #172b2820;
+  position: relative;
+}
+.attire-swatches span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
