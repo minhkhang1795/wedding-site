@@ -4,6 +4,7 @@ window.WEDDING = {
   apiUrl:
     "https://script.google.com/macros/s/AKfycbyIdDyzH8Nyv4CQg1KA6-XMgDD2A9DZ-WEdhjv0WZy-MPAX29WxzlE9777IsQfEkHZf/exec",
   names: ["Khang", "Thuy"],
+  heroNames: ["Minh Khang", "Hong Thuy"],
   dateLine: "Saturday, April 3, 2027",
   dateISO: "2027-04-03T16:00:00+07:00",
   place: "Dalat, Vietnam",
@@ -172,7 +173,7 @@ $("q").placeholder = T.searchPlaceholder;
 $("email").placeholder = T.emailPlaceholder;
 document.title = C.names.join(" & ") + " - Wedding";
 $("names").innerHTML =
-  "<span>" + C.names[0] + "</span><i>&amp;</i><span>" + C.names[1] + "</span>";
+  "<span>" + C.heroNames[0] + "</span><i>&amp;</i><span>" + C.heroNames[1] + "</span>";
 $("fnames").textContent = C.names.join(" & ");
 $("date").textContent = C.dateLine;
 $("place").textContent = C.venue + " · " + C.place;

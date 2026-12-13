@@ -521,13 +521,14 @@ h3 {
   color: var(--ivory);
 }
 .hero h1 {
-  font-size: clamp(3.2rem, 6.7vw, 7rem);
+  font-size: clamp(2.25rem, 5.3vw, 5.4rem);
   line-height: 0.94;
   color: var(--ivory);
   font-weight: 300;
 }
 .hero h1 span {
   display: block;
+  white-space: nowrap;
 }
 .hero h1 i {
   font-size: 0.5em;
@@ -603,10 +604,8 @@ h3 {
     font-size: 2.8rem;
     line-height: 1;
   }
-  .hero h1 span,
   .hero h1 i {
-    display: inline;
-    padding: 0 0.05em;
+    padding: 0.06em 0;
   }
   .hero .date {
     margin: 0.65rem 0 0.15rem;
@@ -1476,6 +1475,7 @@ window.WEDDING = {
   apiUrl:
     "https://script.google.com/macros/s/AKfycbyIdDyzH8Nyv4CQg1KA6-XMgDD2A9DZ-WEdhjv0WZy-MPAX29WxzlE9777IsQfEkHZf/exec",
   names: ["Khang", "Thuy"],
+  heroNames: ["Minh Khang", "Hong Thuy"],
   dateLine: "Saturday, April 3, 2027",
   dateISO: "2027-04-03T16:00:00+07:00",
   place: "Dalat, Vietnam",
@@ -1644,7 +1644,7 @@ $("q").placeholder = T.searchPlaceholder;
 $("email").placeholder = T.emailPlaceholder;
 document.title = C.names.join(" & ") + " - Wedding";
 $("names").innerHTML =
-  "<span>" + C.names[0] + "</span><i>&amp;</i><span>" + C.names[1] + "</span>";
+  "<span>" + C.heroNames[0] + "</span><i>&amp;</i><span>" + C.heroNames[1] + "</span>";
 $("fnames").textContent = C.names.join(" & ");
 $("date").textContent = C.dateLine;
 $("place").textContent = C.venue + " · " + C.place;
