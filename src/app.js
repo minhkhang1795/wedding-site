@@ -10,12 +10,12 @@ window.WEDDING = {
   headline: "We're getting married",
   intro: "From the energy of New York to the quiet charm of Da Lat.",
   events: [
-    ["Ceremony", "4:00 PM", "Garden ceremony at the villas"],
+    ["Ceremony", "3:30 PM", "Garden ceremony at the villas"],
     ["Reception", "6:00 PM", "Dinner, toasts and dancing"],
   ],
   timeline: [
-    ["3:30 PM", "Guests arrive"],
-    ["4:00 PM", "Ceremony"],
+    ["3:00 PM", "Guests arrive"],
+    ["3:30 PM", "Ceremony"],
     ["5:00 PM", "Cocktails in the gardens"],
     ["6:00 PM", "Dinner and reception"],
     ["9:00 PM", "Dancing under the stars"],
