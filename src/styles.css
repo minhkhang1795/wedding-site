@@ -1066,6 +1066,9 @@ footer .script {
 
 .evt { margin-top: 1rem; }
 .evt-title { font: 600 .8rem "Jost", sans-serif; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 .4rem; opacity: .75; }
+.room-interest { margin-top: 1.4rem; padding-top: 1rem; border-top: 1px solid rgba(0,0,0,.12); }
+#roomTitle { font: 600 .95rem/1.45 "Jost", sans-serif; margin: 0 0 .35rem; }
+#roomSubtitle { margin: 0 0 .65rem; }
 #teaBlock { margin-top: 1.4rem; padding-top: 1rem; border-top: 1px solid rgba(0,0,0,.12); }
 
 

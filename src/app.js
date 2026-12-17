@@ -98,6 +98,10 @@ window.WEDDING = {
     serverError: "Could not reach the server. Please try again.",
     welcomePrefix: "Welcome,",
     already: "You already replied. Submitting again will update your answer.",
+    roomTitle: "Are you interested in booking a room at Ana Mandara (4,600,000 VND a night)?",
+    roomSubtitle: "(We might be able to ask for a discount if enough guests are interested.)",
+    roomYes: "Yes",
+    roomNo: "No",
     acceptText: "Joyfully accepts",
     declineText: "Regretfully declines",
     mainEvtTitle: "Wedding Ceremony - April 3, 2027",
@@ -143,6 +147,10 @@ for (const id of [
   "rsvpTitle",
   "searchLabel",
   "welcomePrefix",
+  "roomTitle",
+  "roomSubtitle",
+  "roomYes",
+  "roomNo",
   "acceptText",
   "declineText",
   "unlockIntro",
@@ -384,6 +392,9 @@ function openForm(g, v) {
   document.querySelector('[name=att][value="yes"]').checked = true;
   document.querySelector('[name=tea][value="yes"]').checked = true;
   $("teaBlock").hidden = !g.teaInvited;
+  for (const radio of document.querySelectorAll('[name="room"]')) {
+    radio.checked = radio.value === v?.roomInterest;
+  }
   $("cnt").innerHTML = Array.from(
     { length: g.max },
     (_, i) => "<option>" + (i + 1) + "</option>",
@@ -436,11 +447,16 @@ $("stepUnlock").addEventListener("submit", (e) => {
     });
 });
 function val(n) {
-  return document.querySelector("[name=" + n + "]:checked").value;
+  return document.querySelector("[name=" + n + "]:checked")?.value || "";
 }
 function syncFields() {
-  const any =
-    val("att") === "yes" || (sel && sel.teaInvited && val("tea") === "yes");
+  const mainAttending = val("att") === "yes";
+  const any = mainAttending || (sel && sel.teaInvited && val("tea") === "yes");
+  $("roomBlock").hidden = !mainAttending;
+  for (const radio of document.querySelectorAll('[name="room"]')) {
+    radio.disabled = !mainAttending;
+    radio.required = mainAttending;
+  }
   $("acceptFields").hidden = !any;
   $("declineFields").hidden = any;
   $("email").required = any;
@@ -467,6 +483,7 @@ $("step2").addEventListener("submit", (e) => {
       verifyEmail: sel.verifyEmail || "",
       attending: val("att"),
       mainAttending: val("att"),
+      roomInterest: val("att") === "yes" ? val("room") : "",
       teaAttending: sel.teaInvited ? val("tea") : "",
       count: $("cnt").value,
       email: $("email").value,
