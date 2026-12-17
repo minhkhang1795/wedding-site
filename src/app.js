@@ -98,7 +98,7 @@ window.WEDDING = {
     serverError: "Could not reach the server. Please try again.",
     welcomePrefix: "Welcome,",
     already: "You already replied. Submitting again will update your answer.",
-    roomTitle: "Are you interested in booking a room at Ana Mandara (4,600,000 VND a night)?",
+    roomTitle: "Are you interested in booking a room at Ana Mandara ($150-200 a night)?",
     roomSubtitle: "(We might be able to ask for a discount if enough guests are interested.)",
     roomYes: "Yes",
     roomNo: "No",
@@ -582,5 +582,4 @@ $("step2").addEventListener("submit", (e) => {
   addEventListener("resize", timelineFrame);
   timelineFrame();
 })();
-
 
